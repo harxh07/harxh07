@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="72" viewBox="0 0 860 72" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="71" rx="9" fill="#f6f8fa" stroke="#d0d7de" />
+  <rect x="0.5" y="8" width="4" height="56" rx="2" fill="#0969da" />
+  <line x1="25" y1="0" x2="25" y2="72" stroke="#d0d7de" stroke-width="1.5" />
+  <circle cx="25" cy="25" r="5.5" fill="#ffffff" stroke="#0969da" stroke-width="2.5" />
+
+  <!-- Commit SHA -->
+  <rect x="46" y="14" width="66" height="22" rx="5" fill="#eaeef2" stroke="#d0d7de" />
+  <text x="79.0" y="29" text-anchor="middle" fill="#1f2328" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">7888fc1</text>
+
+  <!-- Branch badge -->
+  <rect x="122" y="14" width="88" height="22" rx="5" fill="#ddf4ff" />
+  <text x="166.0" y="29" text-anchor="middle" fill="#0969da" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">(feat/mcp)</text>
+
+  <!-- Repo name -->
+  <text x="222" y="30" fill="#1f2328" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="15.5" font-weight="700">browser-automation-mcp</text>
+
+  <!-- Summary -->
+  <text x="46" y="54" fill="#59636e" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">Playwright + CDP MCP server with 147 tools, AI planner, self-healing codegen &amp; swarm mode</text>
+
+  <!-- Right metadata -->
+  <circle cx="678" cy="24" r="4.5" fill="#3572A5" />
+  <text x="688" y="28" fill="#1f2328" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">Python</text>
+  <text x="840" y="28" text-anchor="end" fill="#6e7781" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">★ 1  ·  2026-10-11</text>
+  <text x="840" y="54" text-anchor="end" fill="#0969da" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">open repo -&gt;</text>
+</svg>

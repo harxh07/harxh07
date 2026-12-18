@@ -1,37 +1,96 @@
-# Hi, I'm Harsh Kumar 👋
+<div align="center">
 
-**AI Automation & Web Developer** — I build tools that let AI agents do real work: browser automation, MCP servers, chat bots and workflow pipelines.
+<a href="https://harshkumar.me">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+    <img alt="Harsh Kumar — SYS.TELEMETRY // harxh07" src="./assets/hero-dark.svg" width="100%" />
+  </picture>
+</a>
 
----
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/git-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/git-graph-light.svg" />
+  <img alt="git log --graph --all --decorate --oneline" src="./assets/git-graph-dark.svg" width="100%" />
+</picture>
 
-## 🚀 Featured projects
+<a href="https://github.com/harxh07/browser-automation-mcp">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-mcp-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repo-mcp-light.svg" />
+    <img alt="browser-automation-mcp" src="./assets/repo-mcp-dark.svg" width="100%" />
+  </picture>
+</a>
+<a href="https://github.com/harxh07/future-climate-simulator">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-earth-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repo-earth-light.svg" />
+    <img alt="future-climate-simulator" src="./assets/repo-earth-dark.svg" width="100%" />
+  </picture>
+</a>
+<a href="https://github.com/harxh07/studybuddy-zero-to-chat">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-study-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repo-study-light.svg" />
+    <img alt="studybuddy-zero-to-chat" src="./assets/repo-study-dark.svg" width="100%" />
+  </picture>
+</a>
+<a href="https://github.com/harxh07/discord-relay-bot">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/repo-relay-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/repo-relay-light.svg" />
+    <img alt="discord-relay-bot" src="./assets/repo-relay-dark.svg" width="100%" />
+  </picture>
+</a>
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [**browser-automation-mcp**](https://github.com/harxh07/browser-automation-mcp) | Local browser-automation MCP server for Claude Desktop with 147 tools: AI goal planner, self-healing codegen, semantic form-filler, website legitimacy checker, swarm mode | Python, Playwright, Chrome DevTools Protocol, MCP |
-| [**studybuddy-zero-to-chat**](https://github.com/harxh07/studybuddy-zero-to-chat) | Real-time study rooms, 1-to-1 DMs and voice/video calls, built for the CometChat #ZeroToChat challenge | TypeScript, CometChat |
-| [**future-climate-simulator**](https://github.com/harxh07/future-climate-simulator) | "Earth 2076": an interactive climate trajectory simulator with a WebGL globe and an SSP scenario engine, built for Hack Club's Future program | JavaScript, WebGL |
-| [**discord-relay-bot**](https://github.com/harxh07/discord-relay-bot) | Relays Discord messages to an n8n webhook so workflows can power AI auto-replies | Node.js, discord.js, n8n |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-header-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pr-header-light.svg" />
+  <img alt="gh pr status --upstream" src="./assets/pr-header-dark.svg" width="100%" />
+</picture>
 
-## 🛠️ Tech stack
+<a href="https://github.com/questdb/documentation/pull/534">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-questdb-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pr-questdb-light.svg" />
+    <img alt="questdb/documentation #534" src="./assets/pr-questdb-dark.svg" width="100%" />
+  </picture>
+</a>
+<a href="https://github.com/juspay/hyperswitch/pull/13929">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-hyperswitch-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pr-hyperswitch-light.svg" />
+    <img alt="juspay/hyperswitch #13929" src="./assets/pr-hyperswitch-dark.svg" width="100%" />
+  </picture>
+</a>
+<a href="https://github.com/RichardLitt/knowledge/pull/32">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/pr-knowledge-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/pr-knowledge-light.svg" />
+    <img alt="RichardLitt/knowledge #32" src="./assets/pr-knowledge-dark.svg" width="100%" />
+  </picture>
+</a>
 
-- **Languages:** Python · JavaScript · TypeScript
-- **Automation:** Node.js · Playwright · MCP (Model Context Protocol) · n8n · Make
-- **Web:** HTML · CSS · JavaScript
-- **Tools:** Git · GitHub · Claude Code 
+</div>
 
-## 🤝 Open-source contributions
+<details>
+<summary><code>$ cat ./telemetry-spec.txt</code></summary>
 
-- [questdb/documentation #534](https://github.com/questdb/documentation/pull/534): documented Docker file-descriptor limits (open)
-- [juspay/hyperswitch #13929](https://github.com/juspay/hyperswitch/pull/13929): lightweight dev-container Dockerfile (open)
-- [RichardLitt/knowledge #32](https://github.com/RichardLitt/knowledge/pull/32): updated the amending-a-commit guide (merged)
+```text
+SYSTEM      Harsh Kumar (@harxh07) — harshkumar.me
+LANGUAGES   Python · JavaScript · TypeScript · HTML · CSS
+AUTOMATION  Playwright · Chrome DevTools Protocol · MCP · n8n · Make
+RUNTIME     Node.js · PyQt6 · WebGL · Docker · Git · GitHub Actions
+BUILDING    JARVIS (Python/PyQt6 voice assistant) · Unified Four AI Workspace
+PROGRAMS    CometChat #ZeroToChat · Hack Club Future
+TELEMETRY   Self-hosted dual-theme SVGs regenerated every 12h via GitHub Actions
+```
 
-## 🏆 Hackathons & programs
+</details>
 
-- CometChat **Zero to Chat** (#ZeroToChat)
-- Hack Club **Future**
-
-## 🔭 Currently building
-
-- JARVIS: a Python/PyQt6 voice assistant
-- Unified Four AI Workspace
+<p align="center">
+  <a href="https://harshkumar.me"><code>harshkumar.me</code></a> ·
+  <a href="https://github.com/harxh07?tab=repositories"><code>all repositories</code></a> ·
+  <a href="./scripts/generate_telemetry.py"><code>svg generator</code></a> ·
+  <a href="./.github/workflows/telemetry.yml"><code>sync workflow</code></a>
+</p>
