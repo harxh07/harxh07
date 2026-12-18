@@ -359,47 +359,47 @@ def render_git_graph(theme_name: str, data: dict) -> str:
     repos = data["repos"]
     c0, c1, c2, c3 = repos[0], repos[1], repos[2], repos[3]
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="860" height="146" viewBox="0 0 860 146" fill="none">
-  <rect x="0.5" y="0.5" width="859" height="145" rx="10" fill="{t["card"]}" stroke="{t["border"]}" />
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="860" height="154" viewBox="0 0 860 154" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="153" rx="10" fill="{t["card"]}" stroke="{t["border"]}" />
   <text x="20" y="24" fill="{t["muted"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="600">$ git log --graph --all --decorate --oneline</text>
   <text x="840" y="24" text-anchor="end" fill="{t["dim"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">CLICK ANY COMMIT CARD BELOW</text>
   <line x1="20" y1="34" x2="840" y2="34" stroke="{t["border"]}" stroke-width="1" />
 
+  <!-- Top badges cleanly above main rail -->
+  <rect x="24" y="40" width="106" height="19" rx="4" fill="{t["green_bg"]}" stroke="{t["green"]}" stroke-opacity="0.45" />
+  <text x="77" y="53" text-anchor="middle" fill="{t["green"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">HEAD -&gt; main</text>
+  <text x="824" y="53" text-anchor="end" fill="{t["blue"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600">{esc(c3["sha"])}  feat/relay  ({esc(c3["name"])})</text>
+
   <!-- Main rail -->
-  <line x1="36" y1="54" x2="824" y2="54" stroke="{t["green"]}" stroke-width="2.2" stroke-linecap="round" />
-  <line x1="36" y1="54" x2="824" y2="54" stroke="{t["cyan"]}" stroke-width="2.2" stroke-dasharray="14 820" stroke-linecap="round">
+  <line x1="36" y1="68" x2="824" y2="68" stroke="{t["green"]}" stroke-width="2.2" stroke-linecap="round" />
+  <line x1="36" y1="68" x2="824" y2="68" stroke="{t["cyan"]}" stroke-width="2.2" stroke-dasharray="14 820" stroke-linecap="round">
     <animate attributeName="stroke-dashoffset" values="0;-834" dur="3.6s" repeatCount="indefinite" />
   </line>
 
   <!-- Branch curves terminating cleanly at each commit node -->
-  <path d="M 110 54 C 145 54, 150 82, 185 82 L 230 82" stroke="{t["cyan"]}" stroke-width="2" fill="none" />
-  <path d="M 275 54 C 310 54, 315 104, 350 104 L 395 104" stroke="{t["violet"]}" stroke-width="2" fill="none" />
-  <path d="M 455 54 C 490 54, 495 126, 530 126 L 575 126" stroke="{t["amber"]}" stroke-width="2" fill="none" />
+  <path d="M 115 68 C 145 68, 150 94, 175 94 L 200 94" stroke="{t["cyan"]}" stroke-width="2" fill="none" />
+  <path d="M 265 68 C 295 68, 300 116, 325 116 L 350 116" stroke="{t["violet"]}" stroke-width="2" fill="none" />
+  <path d="M 415 68 C 445 68, 450 138, 470 138 L 495 138" stroke="{t["amber"]}" stroke-width="2" fill="none" />
 
   <!-- Nodes on main -->
-  <circle cx="46" cy="54" r="5" fill="{t["green"]}" />
-  <circle cx="110" cy="54" r="4.5" fill="{t["bg"]}" stroke="{t["green"]}" stroke-width="2.2" />
-  <circle cx="275" cy="54" r="4.5" fill="{t["bg"]}" stroke="{t["green"]}" stroke-width="2.2" />
-  <circle cx="455" cy="54" r="4.5" fill="{t["bg"]}" stroke="{t["green"]}" stroke-width="2.2" />
-  <circle cx="650" cy="54" r="5.5" fill="{t["blue"]}" />
-  <circle cx="816" cy="54" r="5.5" fill="{t["green"]}">
+  <circle cx="46" cy="68" r="5" fill="{t["green"]}" />
+  <circle cx="115" cy="68" r="4.5" fill="{t["bg"]}" stroke="{t["green"]}" stroke-width="2.2" />
+  <circle cx="265" cy="68" r="4.5" fill="{t["bg"]}" stroke="{t["green"]}" stroke-width="2.2" />
+  <circle cx="415" cy="68" r="4.5" fill="{t["bg"]}" stroke="{t["green"]}" stroke-width="2.2" />
+  <circle cx="655" cy="68" r="5.5" fill="{t["blue"]}" />
+  <circle cx="822" cy="68" r="5.5" fill="{t["green"]}">
     <animate attributeName="r" values="4.5;6.5;4.5" dur="2.2s" repeatCount="indefinite" />
   </circle>
 
   <!-- Branch labels -->
-  <rect x="65" y="42" width="110" height="20" rx="4" fill="{t["green_bg"]}" stroke="{t["green"]}" stroke-opacity="0.45" />
-  <text x="73" y="56" fill="{t["green"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">HEAD -&gt; main</text>
+  <circle cx="200" cy="94" r="4.5" fill="{t["cyan"]}" />
+  <text x="214" y="98" fill="{t["cyan"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">{esc(c0["sha"])}  feat/mcp  ({esc(c0["name"])})</text>
 
-  <circle cx="230" cy="82" r="4.5" fill="{t["cyan"]}" />
-  <text x="244" y="86" fill="{t["cyan"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">{esc(c0["sha"])}  feat/mcp  ({esc(c0["name"])})</text>
+  <circle cx="350" cy="116" r="4.5" fill="{t["violet"]}" />
+  <text x="364" y="120" fill="{t["violet"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">{esc(c1["sha"])}  feat/webgl  ({esc(c1["name"])})</text>
 
-  <circle cx="395" cy="104" r="4.5" fill="{t["violet"]}" />
-  <text x="409" y="108" fill="{t["violet"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">{esc(c1["sha"])}  feat/webgl  ({esc(c1["name"])})</text>
-
-  <circle cx="575" cy="126" r="4.5" fill="{t["amber"]}" />
-  <text x="589" y="130" fill="{t["amber"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">{esc(c2["sha"])}  feat/realtime</text>
-
-  <text x="665" y="46" fill="{t["blue"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">{esc(c3["sha"])} feat/relay</text>
+  <circle cx="495" cy="138" r="4.5" fill="{t["amber"]}" />
+  <text x="509" y="142" fill="{t["amber"]}" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600">{esc(c2["sha"])}  feat/realtime  ({esc(c2["name"])})</text>
 </svg>
 '''
 
