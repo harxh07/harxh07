@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="134" viewBox="0 0 860 134" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="133" rx="8" fill="#080808" stroke="#222222" />
+  <line x1="137" y1="0" x2="137" y2="134" stroke="#141414" stroke-width="1" /><line x1="292" y1="0" x2="292" y2="134" stroke="#141414" stroke-width="1" /><line x1="447" y1="0" x2="447" y2="134" stroke="#141414" stroke-width="1" /><line x1="602" y1="0" x2="602" y2="134" stroke="#141414" stroke-width="1" /><line x1="756" y1="0" x2="756" y2="134" stroke="#141414" stroke-width="1" />
+  
+  <path d="M 8 20 L 8 8 L 20 8" stroke="#00F0FF" stroke-width="1.6" fill="none" />
+  <path d="M 840 8 L 852 8 L 852 20" stroke="#00F0FF" stroke-width="1.6" fill="none" />
+  <path d="M 8 114 L 8 126 L 20 126" stroke="#00F0FF" stroke-width="1.6" fill="none" />
+  <path d="M 840 126 L 852 126 L 852 114" stroke="#00F0FF" stroke-width="1.6" fill="none" />
+
+  <rect x="24" y="16" width="212" height="20" rx="2" fill="#051619" stroke="#00F0FF" stroke-opacity="0.45" />
+  <text x="130" y="29" text-anchor="middle" fill="#00F0FF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700">EMBEDDED SYSTEMS / SECURITY</text>
+
+  <rect x="244" y="16" width="166" height="20" rx="2" fill="#111111" stroke="#282828" />
+  <text x="327" y="29" text-anchor="middle" fill="#aaaaaa" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">INDEPENDENT RESEARCH</text>
+
+  <text x="834" y="29" text-anchor="end" fill="#AAFF00" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">FIELD NOTE / 001</text>
+
+  <text x="24" y="64" fill="#FFFFFF" font-family="'Space Grotesk', 'Segoe UI', -apple-system, sans-serif" font-size="17" font-weight="700">Mbed TLS After April 2027: What the Future Holds for Embedded Developers</text>
+  <text x="24" y="87" fill="#aaaaaa" font-family="'Space Grotesk', 'Segoe UI', -apple-system, sans-serif" font-size="12.5">Notes on the Mbed TLS maintenance transition, community updates, and what it means for connected devices.</text>
+
+  <text x="24" y="114" fill="#777777" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">04 // THOUGHTS BEYOND CODE</text>
+  <text x="834" y="114" text-anchor="end" fill="#00F0FF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">READ ARTICLE ↗</text>
+</svg>

@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="154" viewBox="0 0 860 154" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="153" rx="8" fill="#050505" stroke="#1e1e1e" />
+  <text x="22" y="28" fill="#AAFF00" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700">02</text>
+  <text x="46" y="28" fill="#FFFFFF" font-family="'Orbitron', 'Space Grotesk', sans-serif" font-size="13" font-weight="700" letter-spacing="1.2">SKILLS &amp; TOOLS</text>
+  <text x="838" y="28" text-anchor="end" fill="#888888" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">the weapons in my arsenal.</text>
+  
+  <rect x="22" y="44" width="196" height="96" rx="4" fill="#0A0A0A" stroke="#222222" />
+  <path d="M 22 54 L 22 44 L 32 44" stroke="#FF6B4A" stroke-width="1.6" fill="none" />
+  <path d="M 208 140 L 218 140 L 218 130" stroke="#FF6B4A" stroke-width="1.6" fill="none" />
+  <text x="36" y="66" fill="#FFFFFF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="0.6">KALI</text>
+  <rect x="36" y="75" width="110" height="18" rx="2" fill="#1a0a07" stroke="#FF6B4A" stroke-opacity="0.45" />
+  <text x="43" y="87" fill="#FF6B4A" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">OFFENSIVE // OS</text>
+  <rect x="36" y="106" width="164" height="5" rx="2" fill="#1a1a1a" />
+  <rect x="36" y="106" width="161" height="5" rx="2" fill="#FF6B4A" />
+  <text x="36" y="128" fill="#777777" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">ROOT EXPLOITS</text>
+  <text x="200" y="128" text-anchor="end" fill="#FF6B4A" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">98.5%</text>
+  <rect x="228" y="44" width="196" height="96" rx="4" fill="#0A0A0A" stroke="#222222" />
+  <path d="M 228 54 L 228 44 L 238 44" stroke="#AAFF00" stroke-width="1.6" fill="none" />
+  <path d="M 414 140 L 424 140 L 424 130" stroke="#AAFF00" stroke-width="1.6" fill="none" />
+  <text x="242" y="66" fill="#FFFFFF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="0.6">CLAUDE</text>
+  <rect x="242" y="75" width="91" height="18" rx="2" fill="#0f1604" stroke="#AAFF00" stroke-opacity="0.45" />
+  <text x="249" y="87" fill="#AAFF00" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">NEURAL // AI</text>
+  <rect x="242" y="106" width="164" height="5" rx="2" fill="#1a1a1a" />
+  <rect x="242" y="106" width="163" height="5" rx="2" fill="#AAFF00" />
+  <text x="242" y="128" fill="#777777" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">SYNAPSE 14MS</text>
+  <text x="406" y="128" text-anchor="end" fill="#AAFF00" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">99.4%</text>
+  <rect x="434" y="44" width="196" height="96" rx="4" fill="#0A0A0A" stroke="#222222" />
+  <path d="M 434 54 L 434 44 L 444 44" stroke="#00F0FF" stroke-width="1.6" fill="none" />
+  <path d="M 620 140 L 630 140 L 630 130" stroke="#00F0FF" stroke-width="1.6" fill="none" />
+  <text x="448" y="66" fill="#FFFFFF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="0.6">AUTOMATION</text>
+  <rect x="448" y="75" width="116" height="18" rx="2" fill="#041619" stroke="#00F0FF" stroke-opacity="0.45" />
+  <text x="455" y="87" fill="#00F0FF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">PIPELINES // BOT</text>
+  <rect x="448" y="106" width="164" height="5" rx="2" fill="#1a1a1a" />
+  <rect x="448" y="106" width="157" height="5" rx="2" fill="#00F0FF" />
+  <text x="448" y="128" fill="#777777" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">AGENTS SYNCED</text>
+  <text x="612" y="128" text-anchor="end" fill="#00F0FF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">24/7</text>
+  <rect x="640" y="44" width="196" height="96" rx="4" fill="#0A0A0A" stroke="#222222" />
+  <path d="M 640 54 L 640 44 L 650 44" stroke="#9D5BFF" stroke-width="1.6" fill="none" />
+  <path d="M 826 140 L 836 140 L 836 130" stroke="#9D5BFF" stroke-width="1.6" fill="none" />
+  <text x="654" y="66" fill="#FFFFFF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" font-weight="700" letter-spacing="0.6">NMAP</text>
+  <rect x="654" y="75" width="116" height="18" rx="2" fill="#120822" stroke="#9D5BFF" stroke-opacity="0.45" />
+  <text x="661" y="87" fill="#9D5BFF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">NETWORK // RECON</text>
+  <rect x="654" y="106" width="164" height="5" rx="2" fill="#1a1a1a" />
+  <rect x="654" y="106" width="160" height="5" rx="2" fill="#9D5BFF" />
+  <text x="654" y="128" fill="#777777" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5">STEALTH SCAN</text>
+  <text x="818" y="128" text-anchor="end" fill="#9D5BFF" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" font-weight="700">97.8%</text>
+</svg>

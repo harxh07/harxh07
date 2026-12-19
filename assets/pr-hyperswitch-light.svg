@@ -1,8 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="860" height="62" viewBox="0 0 860 62" fill="none">
-  <rect x="0.5" y="0.5" width="859" height="61" rx="8" fill="#f6f8fa" stroke="#d0d7de" />
-  <rect x="18" y="12" width="70" height="20" rx="5" fill="#fff8c5" stroke="#9a6700" stroke-opacity="0.4" />
-  <text x="53" y="26" text-anchor="middle" fill="#9a6700" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">OPEN</text>
-  <text x="102" y="27" fill="#1f2328" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" font-weight="700">juspay/hyperswitch #13929</text>
-  <text x="842" y="27" text-anchor="end" fill="#9a6700" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11">view PR -&gt;</text>
-  <text x="18" y="48" fill="#59636e" font-family="'Inter', 'Segoe UI', -apple-system, BlinkMacSystemFont, sans-serif" font-size="12.5">fix(devcontainer): use lightweight Dockerfile instead of production Dockerfile</text>
-</svg>

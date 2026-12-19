@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="156" viewBox="0 0 860 156" fill="none">
+  <rect x="0.5" y="0.5" width="859" height="155" rx="8" fill="#080808" stroke="#222222" />
+  <line x1="137" y1="0" x2="137" y2="156" stroke="#141414" stroke-width="1" /><line x1="292" y1="0" x2="292" y2="156" stroke="#141414" stroke-width="1" /><line x1="447" y1="0" x2="447" y2="156" stroke="#141414" stroke-width="1" /><line x1="602" y1="0" x2="602" y2="156" stroke="#141414" stroke-width="1" /><line x1="756" y1="0" x2="756" y2="156" stroke="#141414" stroke-width="1" />
+  
+  <path d="M 8 20 L 8 8 L 20 8" stroke="#AAFF00" stroke-width="1.6" fill="none" />
+  <path d="M 840 8 L 852 8 L 852 20" stroke="#AAFF00" stroke-width="1.6" fill="none" />
+  <path d="M 8 136 L 8 148 L 20 148" stroke="#AAFF00" stroke-width="1.6" fill="none" />
+  <path d="M 840 148 L 852 148 L 852 136" stroke="#AAFF00" stroke-width="1.6" fill="none" />
+
+  <!-- Top bar -->
+  <circle cx="32" cy="27" r="4" fill="#AAFF00">
+    <animate attributeName="opacity" values="1;0.35;1" dur="2s" repeatCount="indefinite" />
+  </circle>
+  <rect x="44" y="17" width="256" height="20" rx="2" fill="#101804" stroke="#AAFF00" stroke-opacity="0.45" />
+  <text x="53" y="30" fill="#AAFF00" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" letter-spacing="0.6">MODEL CONTEXT PROTOCOL // PLAYWRIGHT</text>
+  <text x="832" y="30" text-anchor="end" fill="#777777" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700">PROJECT // 02</text>
+
+  <!-- Title & description -->
+  <text x="26" y="61" fill="#FFFFFF" font-family="'Space Grotesk', 'Segoe UI', -apple-system, sans-serif" font-size="18.5" font-weight="700">Browser Automation MCP Server</text>
+  <text x="26" y="83" fill="#aaaaaa" font-family="'Space Grotesk', 'Segoe UI', -apple-system, sans-serif" font-size="12.5">Open-source MCP server giving AI providers autonomous Chrome control via Playwright CDP —</text>
+  <text x="26" y="101" fill="#888888" font-family="'Space Grotesk', 'Segoe UI', -apple-system, sans-serif" font-size="12.5">intelligent form filling, multi-tab routing, deep DOM inspection &amp; 147 tools.</text>
+
+  <!-- Tech pills -->
+  <rect x="26" y="116" width="99" height="22" rx="3" fill="#111111" stroke="#262626" /><text x="75.5" y="131" text-anchor="middle" fill="#cccccc" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Python 3.10+</text><rect x="133" y="116" width="86" height="22" rx="3" fill="#111111" stroke="#262626" /><text x="176.0" y="131" text-anchor="middle" fill="#cccccc" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Playwright</text><rect x="227" y="116" width="86" height="22" rx="3" fill="#111111" stroke="#262626" /><text x="270.0" y="131" text-anchor="middle" fill="#cccccc" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">Chrome CDP</text><rect x="321" y="116" width="99" height="22" rx="3" fill="#111111" stroke="#262626" /><text x="370.5" y="131" text-anchor="middle" fill="#cccccc" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5">MCP Protocol</text>
+
+  <!-- Right status + CTA -->
+  <text x="832" y="113" text-anchor="end" fill="#777777" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10">OPEN SOURCE // GITHUB</text>
+  <text x="832" y="132" text-anchor="end" fill="#AAFF00" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700">VIEW ON GITHUB ↗</text>
+</svg>
