@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="28" role="img" aria-label="GROQ">
+  <title>GROQ</title>
+  <g shape-rendering="crispEdges"><rect width="82" height="28" fill="#141920"/></g>
+  <g transform="translate(9, 7)">
+    <circle cx="7" cy="7" r="6.6" fill="#F55036"/>
+    <path d="M 9.6 5.2 A 3.4 3.4 0 1 0 10.2 8.2 H 7.2 V 6.9 H 11.4 V 7.5 A 4.6 4.6 0 1 1 10.4 4.1 Z" fill="#FFFFFF"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="510" y="175" textLength="360" font-weight="bold">GROQ</text>
+  </g>
+</svg>

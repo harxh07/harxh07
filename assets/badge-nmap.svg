@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="82" height="28" role="img" aria-label="NMAP">
+  <title>NMAP</title>
+  <g shape-rendering="crispEdges"><rect width="82" height="28" fill="#141920"/></g>
+  <g transform="translate(8, 7)">
+    <path d="M 0.5 7 C 3.2 2.4, 12.8 2.4, 15.5 7 C 12.8 11.6, 3.2 11.6, 0.5 7 Z" fill="none" stroke="#58A6FF" stroke-width="1.5"/>
+    <circle cx="8" cy="7" r="3.1" fill="none" stroke="#58A6FF" stroke-width="1.4"/>
+    <circle cx="8" cy="7" r="1.4" fill="#FFFFFF"/>
+  </g>
+  <g fill="#fff" text-anchor="middle" font-family="Verdana,Geneva,DejaVu Sans,sans-serif" text-rendering="geometricPrecision" font-size="100">
+    <text transform="scale(.1)" x="510" y="175" textLength="360" font-weight="bold">NMAP</text>
+  </g>
+</svg>
