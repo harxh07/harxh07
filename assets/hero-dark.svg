@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" fill="none">
+  <defs>
+    <linearGradient id="accentLine_dark" x1="4" y1="0" x2="360" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#AAFF00" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#00F0FF" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </linearGradient>
+    <radialGradient id="ambientGlow_dark" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#AAFF00" stop-opacity="0.14" />
+      <stop offset="65%" stop-color="#00F0FF" stop-opacity="0.04" />
+      <stop offset="100%" stop-color="#00F0FF" stop-opacity="0" />
+    </radialGradient>
+  </defs>
+
+  <!-- Subtle architectural dot field around orbital focal point -->
+  <circle cx="648" cy="20" r="1.1" fill="#30363d" opacity="0.08" /><circle cx="648" cy="42" r="1.1" fill="#30363d" opacity="0.08" /><circle cx="648" cy="64" r="1.1" fill="#30363d" opacity="0.10" /><circle cx="648" cy="86" r="1.1" fill="#30363d" opacity="0.11" /><circle cx="648" cy="108" r="1.1" fill="#30363d" opacity="0.10" /><circle cx="648" cy="130" r="1.1" fill="#30363d" opacity="0.08" /><circle cx="648" cy="152" r="1.1" fill="#30363d" opacity="0.08" /><circle cx="670" cy="20" r="1.1" fill="#30363d" opacity="0.11" /><circle cx="670" cy="42" r="1.1" fill="#30363d" opacity="0.16" /><circle cx="670" cy="64" r="1.1" fill="#30363d" opacity="0.19" /><circle cx="670" cy="86" r="1.1" fill="#30363d" opacity="0.20" /><circle cx="670" cy="108" r="1.1" fill="#30363d" opacity="0.19" /><circle cx="670" cy="130" r="1.1" fill="#30363d" opacity="0.15" /><circle cx="670" cy="152" r="1.1" fill="#30363d" opacity="0.10" /><circle cx="692" cy="20" r="1.1" fill="#30363d" opacity="0.18" /><circle cx="692" cy="42" r="1.1" fill="#30363d" opacity="0.24" /><circle cx="692" cy="64" r="1.1" fill="#30363d" opacity="0.28" /><circle cx="692" cy="86" r="1.1" fill="#30363d" opacity="0.29" /><circle cx="692" cy="108" r="1.1" fill="#30363d" opacity="0.27" /><circle cx="692" cy="130" r="1.1" fill="#30363d" opacity="0.23" /><circle cx="692" cy="152" r="1.1" fill="#30363d" opacity="0.17" /><circle cx="714" cy="20" r="1.1" fill="#30363d" opacity="0.24" /><circle cx="714" cy="42" r="1.1" fill="#30363d" opacity="0.31" /><circle cx="714" cy="64" r="1.1" fill="#30363d" opacity="0.36" /><circle cx="714" cy="86" r="1.1" fill="#30363d" opacity="0.38" /><circle cx="714" cy="108" r="1.1" fill="#30363d" opacity="0.35" /><circle cx="714" cy="130" r="1.1" fill="#30363d" opacity="0.30" /><circle cx="714" cy="152" r="1.1" fill="#30363d" opacity="0.22" /><circle cx="736" cy="20" r="1.1" fill="#30363d" opacity="0.28" /><circle cx="736" cy="42" r="1.1" fill="#30363d" opacity="0.36" /><circle cx="736" cy="64" r="1.1" fill="#30363d" opacity="0.43" /><circle cx="736" cy="86" r="1.1" fill="#30363d" opacity="0.47" /><circle cx="736" cy="108" r="1.1" fill="#30363d" opacity="0.42" /><circle cx="736" cy="130" r="1.1" fill="#30363d" opacity="0.35" /><circle cx="736" cy="152" r="1.1" fill="#30363d" opacity="0.26" /><circle cx="758" cy="20" r="1.1" fill="#30363d" opacity="0.29" /><circle cx="758" cy="42" r="1.1" fill="#30363d" opacity="0.38" /><circle cx="758" cy="64" r="1.1" fill="#30363d" opacity="0.47" /><circle cx="758" cy="86" r="1.1" fill="#30363d" opacity="0.54" /><circle cx="758" cy="108" r="1.1" fill="#30363d" opacity="0.45" /><circle cx="758" cy="130" r="1.1" fill="#30363d" opacity="0.36" /><circle cx="758" cy="152" r="1.1" fill="#30363d" opacity="0.27" /><circle cx="780" cy="20" r="1.1" fill="#30363d" opacity="0.27" /><circle cx="780" cy="42" r="1.1" fill="#30363d" opacity="0.35" /><circle cx="780" cy="64" r="1.1" fill="#30363d" opacity="0.42" /><circle cx="780" cy="86" r="1.1" fill="#30363d" opacity="0.45" /><circle cx="780" cy="108" r="1.1" fill="#30363d" opacity="0.41" /><circle cx="780" cy="130" r="1.1" fill="#30363d" opacity="0.34" /><circle cx="780" cy="152" r="1.1" fill="#30363d" opacity="0.26" /><circle cx="802" cy="20" r="1.1" fill="#30363d" opacity="0.23" /><circle cx="802" cy="42" r="1.1" fill="#30363d" opacity="0.30" /><circle cx="802" cy="64" r="1.1" fill="#30363d" opacity="0.35" /><circle cx="802" cy="86" r="1.1" fill="#30363d" opacity="0.36" /><circle cx="802" cy="108" r="1.1" fill="#30363d" opacity="0.34" /><circle cx="802" cy="130" r="1.1" fill="#30363d" opacity="0.28" /><circle cx="802" cy="152" r="1.1" fill="#30363d" opacity="0.22" /><circle cx="824" cy="20" r="1.1" fill="#30363d" opacity="0.17" /><circle cx="824" cy="42" r="1.1" fill="#30363d" opacity="0.22" /><circle cx="824" cy="64" r="1.1" fill="#30363d" opacity="0.26" /><circle cx="824" cy="86" r="1.1" fill="#30363d" opacity="0.27" /><circle cx="824" cy="108" r="1.1" fill="#30363d" opacity="0.26" /><circle cx="824" cy="130" r="1.1" fill="#30363d" opacity="0.22" /><circle cx="824" cy="152" r="1.1" fill="#30363d" opacity="0.16" /><circle cx="846" cy="20" r="1.1" fill="#30363d" opacity="0.10" /><circle cx="846" cy="42" r="1.1" fill="#30363d" opacity="0.15" /><circle cx="846" cy="64" r="1.1" fill="#30363d" opacity="0.17" /><circle cx="846" cy="86" r="1.1" fill="#30363d" opacity="0.18" /><circle cx="846" cy="108" r="1.1" fill="#30363d" opacity="0.17" /><circle cx="846" cy="130" r="1.1" fill="#30363d" opacity="0.14" /><circle cx="846" cy="152" r="1.1" fill="#30363d" opacity="0.09" />
+  <circle cx="756" cy="84" r="95" fill="url(#ambientGlow_dark)" />
+
+  <!-- Minimalist typography -->
+  <text x="4" y="42" fill="#8b949e" font-family="'Space Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="600" letter-spacing="2">HARXH07  ·  INDIA</text>
+  <text x="4" y="92" fill="#f0f6fc" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="44" font-weight="800" letter-spacing="-1.2">Harsh Kumar</text>
+  <text x="4" y="124" fill="#9ea7b3" font-family="'Space Grotesk', 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="16" font-weight="400">AI Automation  ·  Browser Agents  ·  Security &amp; Systems</text>
+  <rect x="4" y="142" width="356" height="2" rx="1" fill="url(#accentLine_dark)" />
+
+  <!-- Understated kinetic orbital geometry -->
+  <circle cx="756" cy="84" r="62" stroke="#21262d" stroke-width="1" />
+  <circle cx="756" cy="84" r="42" stroke="#30363d" stroke-width="1" stroke-dasharray="4 6">
+    <animateTransform attributeName="transform" type="rotate" from="0 756 84" to="360 756 84" dur="36s" repeatCount="indefinite" />
+  </circle>
+  <circle cx="756" cy="84" r="24" stroke="#00F0FF" stroke-opacity="0.45" stroke-width="1.2" stroke-dasharray="28 124">
+    <animateTransform attributeName="transform" type="rotate" from="360 756 84" to="0 756 84" dur="14s" repeatCount="indefinite" />
+  </circle>
+
+  <!-- Orbiting nodes -->
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="0 756 84" to="360 756 84" dur="18s" repeatCount="indefinite" />
+    <circle cx="756" cy="22" r="3.2" fill="#AAFF00" />
+  </g>
+  <g>
+    <animateTransform attributeName="transform" type="rotate" from="180 756 84" to="-180 756 84" dur="24s" repeatCount="indefinite" />
+    <circle cx="798" cy="84" r="2.6" fill="#00F0FF" />
+  </g>
+  <circle cx="756" cy="84" r="4" fill="#AAFF00">
+    <animate attributeName="opacity" values="1;0.45;1" dur="3s" repeatCount="indefinite" />
+  </circle>
+</svg>
